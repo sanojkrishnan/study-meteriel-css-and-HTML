@@ -1,0 +1,8 @@
+.section-1{
+    width: 500px; height: 500px; background-color: aqua;
+}
+@media  screen and (max-width:400px){.section-1{
+    background-color: black; font-size: 33px; color: aliceblue;
+}
+    
+}

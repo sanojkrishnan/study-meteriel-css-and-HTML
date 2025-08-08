@@ -1,0 +1,30 @@
+
+button:hover{
+    font-size: large; color: red; background-color: black;
+}
+input:focus{
+    background-color
+    : red;
+}
+
+h1,h2,h3{
+    color: red; background-color: blue; 
+}
+p{color: green;}
+#para1{color: blue; line-height: 50px;}
+#section-1 h1{
+    color: yellowgreen; background-color: white; position: fixed;
+}
+#section-2 h1{
+    position: sticky;
+}
+#section-2 h2{
+    color:black; background-color: blueviolet; font-size: 300px; font-weight: bold; font-family: sans-serif; font-style: italic; text-decoration: line-through; text-decoration: underline; text-decoration: overline; 
+}
+#inline-block1{ width: 500px; height: 200px;display:inline-block; background-color: black;}
+#inline-block2{ width: 500px; height: 200px;display: inline-block; background-color: yellow;}
+
+#maxvidth p{
+    max-width: 700px; min-height:200px ; background-color: aqua;
+}
+
